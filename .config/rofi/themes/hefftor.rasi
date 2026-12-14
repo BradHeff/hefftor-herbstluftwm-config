@@ -1,0 +1,110 @@
+/*
+ * HefftorLinux rofi theme. Colours from the default wallpaper's palette
+ * (stary-night), so it doesn't depend on pywal being installed.
+ */
+* {
+    bg:          #031525e6;
+    bg-alt:      #0a2236;
+    fg:          #a7cddd;
+    fg-dim:      #748f9a;
+    accent:      #23A6C6;
+    accent-alt:  #546998;
+    urgent:      #BA72AD;
+
+    background-color: transparent;
+    text-color:       @fg;
+    font:             "Noto Sans 11";
+}
+
+window {
+    width:            36%;
+    location:         center;
+    anchor:           center;
+    background-color: @bg;
+    border:           2px;
+    border-color:     @accent-alt;
+    border-radius:    10px;
+    padding:          16px;
+}
+
+mainbox {
+    spacing:  12px;
+    children: [ inputbar, message, listview ];
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border-radius:    8px;
+    padding:          8px 12px;
+    spacing:          8px;
+    children:         [ prompt, entry ];
+}
+
+prompt {
+    text-color: @accent;
+}
+
+entry {
+    placeholder:       "Search...";
+    placeholder-color: @fg-dim;
+    cursor:            text;
+}
+
+message {
+    background-color: @bg-alt;
+    border-radius:    8px;
+    padding:          8px;
+}
+
+listview {
+    lines:        8;
+    columns:      1;
+    spacing:      4px;
+    fixed-height: true;
+    scrollbar:    false;
+}
+
+element {
+    padding:       8px 10px;
+    spacing:       10px;
+    border-radius: 6px;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: transparent;
+    text-color:       @fg;
+}
+
+element normal.urgent,
+element alternate.urgent {
+    text-color: @urgent;
+}
+
+element normal.active,
+element alternate.active {
+    text-color: @accent;
+}
+
+element selected.normal,
+element selected.active {
+    background-color: @accent-alt;
+    text-color:       #ffffff;
+}
+
+element selected.urgent {
+    background-color: @urgent;
+    text-color:       #ffffff;
+}
+
+element-icon {
+    size:             24px;
+    background-color: transparent;
+    text-color:       inherit;
+}
+
+element-text {
+    background-color: transparent;
+    text-color:       inherit;
+    vertical-align:   0.5;
+}

@@ -1,0 +1,14 @@
+/* HefftorLinux rofi theme, full screen (super+F11). */
+@import "hefftor"
+
+window {
+    fullscreen:    true;
+    width:         100%;
+    border:        0px;
+    border-radius: 0px;
+    padding:       15% 30%;
+}
+
+listview {
+    lines: 14;
+}

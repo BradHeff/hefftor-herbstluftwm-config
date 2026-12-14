@@ -1,0 +1,17 @@
+/* HefftorLinux rofi settings (rofi 1.7+ / 2.x format). */
+configuration {
+    modi: "drun,run,window,ssh";
+    show-icons: true;
+    icon-theme: "Tela-purple-dark";
+    terminal: "urxvt";
+    font: "Noto Sans 11";
+    case-sensitive: false;
+    sort: true;
+    drun-display-format: "{name}";
+    display-drun: "Apps";
+    display-run: "Run";
+    display-window: "Windows";
+    display-ssh: "SSH";
+}
+
+@theme "hefftor"
