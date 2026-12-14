@@ -1,0 +1,27 @@
+{
+    "wallpaper": "/usr/share/backgrounds/hefftorlinux_4k/stary-night.jpg",
+    "alpha": "100",
+    "special": {
+        "background": "#031525",
+        "foreground": "#a7cddd",
+        "cursor": "#a7cddd"
+    },
+    "colors": {
+        "color0": "#031525",
+        "color1": "#0470AC",
+        "color2": "#546998",
+        "color3": "#BA72AD",
+        "color4": "#1D91B3",
+        "color5": "#5DA2BF",
+        "color6": "#23A6C6",
+        "color7": "#a7cddd",
+        "color8": "#748f9a",
+        "color9": "#0470AC",
+        "color10": "#546998",
+        "color11": "#BA72AD",
+        "color12": "#1D91B3",
+        "color13": "#5DA2BF",
+        "color14": "#23A6C6",
+        "color15": "#a7cddd"
+    }
+}
