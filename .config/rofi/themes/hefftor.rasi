@@ -1,6 +1,8 @@
 /*
- * HefftorLinux rofi theme. Colours from the default wallpaper's palette
- * (stary-night), so it doesn't depend on pywal being installed.
+ * HefftorLinux rofi theme. The colours below are the default wallpaper's
+ * palette (stary-night). When pywal has run, ~/.cache/wal/hefftor-rofi.rasi
+ * (made from ~/.config/wal/templates/hefftor-rofi.rasi) replaces them with
+ * the current wallpaper's colours.
  */
 * {
     bg:          #031525e6;
@@ -15,6 +17,9 @@
     text-color:       @fg;
     font:             "Noto Sans 11";
 }
+
+/* "?import": rofi skips it quietly when pywal hasn't made the file yet. */
+?import "~/.cache/wal/hefftor-rofi.rasi"
 
 window {
     width:            36%;
