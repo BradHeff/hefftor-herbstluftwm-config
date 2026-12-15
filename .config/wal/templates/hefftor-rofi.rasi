@@ -1,0 +1,11 @@
+/* Made by pywal from ~/.config/wal/templates/hefftor-rofi.rasi. Imported by
+   ~/.config/rofi/themes/hefftor.rasi so rofi follows the wallpaper. */
+* {{
+    bg:         {color0}e6;
+    bg-alt:     {color0.lighten(4)};
+    fg:         {color7};
+    fg-dim:     {color8};
+    accent:     {color6};
+    accent-alt: {color2};
+    urgent:     {color3};
+}}
